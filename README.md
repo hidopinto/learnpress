@@ -28,7 +28,7 @@ LearnPress is free but it still allows you to sell your courses with many paymen
 
 **Communicate with your Students**
 
-By supporting BuddyPess, LearnPress will help you to communicate with your student or instructor via WordPress forum. Learning is not only on your own. Study, make friends and have fun.  
+By supporting BuddyPress, LearnPress will help you to communicate with your student or instructor via WordPress forum. Learning is not only on your own. Study, make friends and have fun.  
 
 **LearnPress provide a bunch of Add-ons**
 
